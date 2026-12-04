@@ -41,6 +41,11 @@
 
         {% block additional_head %}
         {% endblock additional_head %}
+        <script>
+            path: (p) => location.host + p
+            };
+        </script>
+        <script defer src="https://analytics.gijs6.nl/script.js" data-website-id="4949c5dd-c644-4139-a3c0-01a2a790ad5c" data-domains="gijs6.nl"></script>
     </head>
 
     <body class="body{% if bare_page %} body--bare{% endif %}">
