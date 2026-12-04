@@ -30,7 +30,6 @@ deploy() {
   g:deploy
 }
 
-release() {
-  g:publish
+archive() {
   cd ../timecapsule.gijs6.nl; shake archive https://gijs6.nl v4; git add site/versions/v4; git add site/v4.png; shake format; git commit -m "Update v4"; shake publish
 }
