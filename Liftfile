@@ -1,4 +1,4 @@
 name: gijs6.nl
 type: static
-runner: dec
+cluster: dupunk.to
 src: build
