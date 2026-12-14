@@ -44,7 +44,7 @@ Here's what the new banknotes will look like:
     </figure>
 </div>
 
-## And now we wait...
+## And now we wait
 
 And wait. And wait some more.
 
