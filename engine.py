@@ -238,7 +238,6 @@ def process_blog(build_dir, template_env, md_processor, data):
                 active_page=blog_section,
                 canonical_path=f"/{blog_section}/",
                 data=data,
-                source_path=os.path.join(TEMPLATES_DIR, BLOG_INDEX_TEMPLATE),
             )
         )
 
@@ -251,7 +250,6 @@ def process_blog(build_dir, template_env, md_processor, data):
                     active_page=blog_section,
                     canonical_path=f"/{blog_section}/{post['slug']}",
                     data=data,
-                    source_path=os.path.join(BLOG_DIR, f"{post['slug']}.md"),
                 )
             )
 
@@ -360,7 +358,7 @@ def process_site_files(build_dir, template_env, md_processor, data):
 
                     template = template_env.get_template(template_name)
                     rendered = template.render(
-                        page=page_data, data=data, source_path=filepath
+                        page=page_data, data=data
                     )
 
                     with open(output_path, "w", encoding="utf-8") as f:
@@ -388,7 +386,7 @@ def process_site_files(build_dir, template_env, md_processor, data):
 
                         template = template_env.get_template(template_name)
                         rendered = template.render(
-                            page=page_data, data=data, source_path=filepath
+                            page=page_data, data=data
                         )
                     except (OSError, TemplateError) as e:
                         warn(f"Failed to render {filepath}: {e}")
@@ -401,7 +399,6 @@ def process_site_files(build_dir, template_env, md_processor, data):
                             active_page=active_page,
                             canonical_path=canonical_path,
                             data=data,
-                            source_path=filepath,
                         )
                     except (OSError, TemplateError) as e:
                         warn(f"Failed to render {filepath}: {e}")
