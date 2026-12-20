@@ -357,9 +357,7 @@ def process_site_files(build_dir, template_env, md_processor, data):
                         page_data["canonical_path"] = canonical_path
 
                     template = template_env.get_template(template_name)
-                    rendered = template.render(
-                        page=page_data, data=data
-                    )
+                    rendered = template.render(page=page_data, data=data)
 
                     with open(output_path, "w", encoding="utf-8") as f:
                         f.write(rendered)
@@ -385,9 +383,7 @@ def process_site_files(build_dir, template_env, md_processor, data):
                             page_data["canonical_path"] = canonical_path
 
                         template = template_env.get_template(template_name)
-                        rendered = template.render(
-                            page=page_data, data=data
-                        )
+                        rendered = template.render(page=page_data, data=data)
                     except (OSError, TemplateError) as e:
                         warn(f"Failed to render {filepath}: {e}")
                         continue
