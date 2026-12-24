@@ -1,0 +1,68 @@
+html::before,
+html::after {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    inset: calc(-1 * var(--snow-height)) 0 0 calc(-1 * var(--snow-width));
+    background-size: var(--snow-width) var(--snow-height);
+    pointer-events: none;
+    animation: snow var(--snow-duration) linear infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+
+html::before {
+    --snow-width: 310px;
+    --snow-height: 430px;
+    --snow-duration: 38s;
+
+    background-image: radial-gradient(circle at 42px 61px, var(--color-white) 1px, transparent 1.5px), radial-gradient(circle at 201px 24px, var(--color-white) 1px, transparent 1.5px), radial-gradient(circle at 268px 173px, var(--color-white) 1px, transparent 1.5px), radial-gradient(circle at 117px 208px, var(--color-white) 1px, transparent 1.5px), radial-gradient(circle at 23px 297px, var(--color-white) 1px, transparent 1.5px), radial-gradient(circle at 186px 362px, var(--color-white) 1px, transparent 1.5px);
+    opacity: 0.45;
+}
+
+html::after {
+    --snow-width: 470px;
+    --snow-height: 590px;
+    --snow-duration: 32s;
+
+    background-image: radial-gradient(circle at 83px 112px, var(--color-white) 2px, transparent 2.5px), radial-gradient(circle at 352px 47px, var(--color-white) 1.5px, transparent 2px), radial-gradient(circle at 219px 268px, var(--color-white) 2px, transparent 2.5px), radial-gradient(circle at 431px 391px, var(--color-white) 2px, transparent 2.5px), radial-gradient(circle at 37px 478px, var(--color-white) 1.5px, transparent 2px);
+    opacity: 0.6;
+}
+
+@keyframes snow {
+    to {
+        transform: translate(var(--snow-width), var(--snow-height));
+    }
+}
+
+.body::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 28px;
+    background: url("lights.svg") repeat-x;
+    pointer-events: none;
+
+    @media (width <= 750px) {
+        display: none;
+    }
+}
+
+.sidebar__logo-first,
+.page__brand-first {
+    position: relative;
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: -0.14em;
+        left: -0.16em;
+        width: 0.68em;
+        aspect-ratio: 4 / 3;
+        background: url("santa-hat.svg") center / contain no-repeat;
+        transform: rotate(-14deg);
+        pointer-events: none;
+    }
+}
