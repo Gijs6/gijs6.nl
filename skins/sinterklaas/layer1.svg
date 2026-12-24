@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="370" viewBox="0 0 270 370">
+    <g transform="translate(136 152) rotate(-25) scale(.6)"><path fill="#dba667" d="M-6-2-3-6 3-5 6-1 5 4 0 6-5 4z" /><path fill="#b87f42" d="M-6-2-5 4 0 6 5 4 1 2-3 2z" /></g>
+    <g transform="translate(224 353) rotate(-25) scale(.6)"><circle r="6" fill="#f3e3c6" /><path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.75" d="M-3.5-1.5Q-3-4 0-4" /></g>
+    <g transform="translate(255 200) rotate(-10) scale(.6)"><circle r="5.5" fill="#a65f2b" /><path fill="none" stroke="#6b3517" stroke-linecap="round" d="M-3-1l2 1 1-2M1 3l1-2 2 0" /><path fill="none" stroke="#cf8f55" stroke-linecap="round" stroke-width="1.5" d="M-3.5-2.5Q-2-4 0-4" /></g>
+    <g transform="translate(85 270) rotate(-25) scale(.6)"><circle r="6" fill="#7d4422" /><path fill="none" stroke="#c99068" stroke-linecap="round" stroke-width="1.75" d="M-3.5-1.5Q-3-4 0-4" /></g>
+    <g transform="translate(193 261) rotate(-20) scale(.6)"><circle r="6" fill="#4a2411" /><path fill="none" stroke="#a87350" stroke-linecap="round" stroke-width="1.75" d="M-3.5-1.5Q-3-4 0-4" /></g>
+    <g transform="translate(54 27) rotate(25) scale(.6)"><path fill="#dba667" d="M-6-2-3-6 3-5 6-1 5 4 0 6-5 4z" /><path fill="#b87f42" d="M-6-2-5 4 0 6 5 4 1 2-3 2z" /></g>
+    <g transform="translate(172 38) rotate(25) scale(.6)"><circle r="6" fill="#f3e3c6" /><path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.75" d="M-3.5-1.5Q-3-4 0-4" /></g>
+    <g transform="translate(217 116) rotate(20) scale(.6)"><circle r="5.5" fill="#a65f2b" /><path fill="none" stroke="#6b3517" stroke-linecap="round" d="M-3-1l2 1 1-2M1 3l1-2 2 0" /><path fill="none" stroke="#cf8f55" stroke-linecap="round" stroke-width="1.5" d="M-3.5-2.5Q-2-4 0-4" /></g>
+</svg>

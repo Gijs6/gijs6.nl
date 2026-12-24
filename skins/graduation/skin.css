@@ -1,0 +1,65 @@
+html::before,
+html::after,
+.body::before {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    inset: calc(-1 * var(--layer-height)) 0 0 calc(-1 * var(--layer-width));
+    background-size: var(--layer-width) var(--layer-height);
+    pointer-events: none;
+    animation: fall var(--layer-duration) linear infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+
+html::before {
+    --layer-width: 270px;
+    --layer-height: 370px;
+    --layer-duration: 42s;
+
+    background-image: url("layer1.svg");
+    opacity: 0.5;
+}
+
+.body::before {
+    --layer-width: 350px;
+    --layer-height: 470px;
+    --layer-duration: 26s;
+
+    background-image: url("layer2.svg");
+    opacity: 0.75;
+}
+
+html::after {
+    --layer-width: 530px;
+    --layer-height: 690px;
+    --layer-duration: 20s;
+
+    background-image: url("layer3.svg");
+    opacity: 1;
+}
+
+@keyframes fall {
+    to {
+        transform: translate(var(--layer-width), var(--layer-height));
+    }
+}
+
+.sidebar__logo-first,
+.page__brand-first {
+    position: relative;
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: -0.14em;
+        left: -0.16em;
+        width: 0.68em;
+        aspect-ratio: 4 / 3;
+        background: url("hat.svg") center / contain no-repeat;
+        transform: rotate(-14deg);
+        pointer-events: none;
+    }
+}

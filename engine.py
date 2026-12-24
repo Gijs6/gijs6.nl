@@ -32,6 +32,8 @@ BUILD_DIR = "build"
 BUILD_DEV_DIR = "build-dev"
 TEMPLATES_DIR = os.path.join(SITE_DIR, "templates")
 BLOG_DIR = os.path.join(SITE_DIR, "blog")
+SKINS_DIR = "skins"
+ACTIVE_SKIN = "christmas"
 
 BLOG_INDEX_TEMPLATE = "blog_index.html"
 BLOG_POST_TEMPLATE = "blog_post.html"
@@ -407,6 +409,14 @@ def process_site_files(build_dir, template_env, md_processor, data):
                 shutil.copy2(filepath, output_path)
 
 
+def copy_skin(build_dir):
+    if ACTIVE_SKIN:
+        shutil.copytree(
+            os.path.join(SKINS_DIR, ACTIVE_SKIN),
+            os.path.join(build_dir, SKINS_DIR, ACTIVE_SKIN),
+        )
+
+
 def generate_sitemap(build_dir, posts):
     urlset = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     blog_section = os.path.basename(BLOG_DIR)
@@ -568,6 +578,7 @@ def build(output_dir=None):
     md_processor = Markdown(extensions=["meta", "tables", "fenced_code"])
     data = get_data()
     data["is_dev"] = output_dir != BUILD_DIR
+    data["skin"] = ACTIVE_SKIN
     setup_time = time.time() - setup_start
     print(f"{Fore.GREEN}done ({setup_time * 1000:.0f}ms){Style.RESET_ALL}")
 
@@ -580,6 +591,7 @@ def build(output_dir=None):
     print("> Processing site files... ", end="", flush=True)
     files_start = time.time()
     process_site_files(temp_build_dir, template_env, md_processor, data)
+    copy_skin(temp_build_dir)
     files_time = time.time() - files_start
     print(f"{Fore.GREEN}done ({files_time * 1000:.0f}ms){Style.RESET_ALL}")
 
@@ -611,6 +623,8 @@ def serve(port=8000, host="0.0.0.0"):
     observer = Observer()
     handler = BuildHandler(lambda: build(output_dir=BUILD_DEV_DIR))
     observer.schedule(handler, SITE_DIR, recursive=True)
+    if os.path.isdir(SKINS_DIR):
+        observer.schedule(handler, SKINS_DIR, recursive=True)
     observer.schedule(handler, ".", recursive=False)
     observer.start()
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40">
+    <path fill="none" stroke="#2c0c54" stroke-width="1.5" d="M0 2q60 20 120 0 60 20 120 0 60 20 120 0 60 20 120 0" />
+    <path stroke="#2c0c54" stroke-width="1.5" d="M30 9v6" />
+    <g fill="none" stroke-linecap="square" stroke-linejoin="round" transform="translate(30 25)"><path stroke="#6b3517" stroke-width="6.5" d="M6-5.5Q4-8 0-8c-4 0-6 3.5-6 8s2 8 6 8q4 0 6-2V0H1" /><path stroke="#c07a45" stroke-width="3.5" d="M6-5.5Q4-8 0-8c-4 0-6 3.5-6 8s2 8 6 8q4 0 6-2V0H1" /></g>
+    <path stroke="#2c0c54" stroke-width="1.5" d="M150 9v6" />
+    <g fill="none" stroke-linecap="square" stroke-linejoin="round" transform="translate(150 25)"><path stroke="#6b3517" stroke-width="6.5" d="M-4-8h8M0-8V8M-4 8h8" /><path stroke="#c07a45" stroke-width="3.5" d="M-4-8h8M0-8V8M-4 8h8" /></g>
+    <path stroke="#2c0c54" stroke-width="1.5" d="M270 9v6" />
+    <g fill="none" stroke-linecap="square" stroke-linejoin="round" transform="translate(270 25)"><path stroke="#6b3517" stroke-width="6.5" d="M-2-8h7M3-8V3q0 5-4.5 5T-6 4" /><path stroke="#c07a45" stroke-width="3.5" d="M-2-8h7M3-8V3q0 5-4.5 5T-6 4" /></g>
+    <path stroke="#2c0c54" stroke-width="1.5" d="M390 9v6" />
+    <g fill="none" stroke-linecap="square" stroke-linejoin="round" transform="translate(390 25)"><path stroke="#6b3517" stroke-width="6.5" d="M5-5Q4-8 0-8c-3 0-5 1.5-5 4S-3-.5 0 0s5 1.5 5 4-2 4-5 4-5-1-5.5-3.5" /><path stroke="#c07a45" stroke-width="3.5" d="M5-5Q4-8 0-8c-3 0-5 1.5-5 4S-3-.5 0 0s5 1.5 5 4-2 4-5 4-5-1-5.5-3.5" /></g>
+    <path stroke="#2c0c54" stroke-width="1.5" d="M210 9v7" />
+    <path fill="#c8322f" d="M201 18h18v15h-18z" /><path fill="#e9b949" d="M208.5 18h3v15h-3zM201 24h18v3h-18z" /><path fill="none" stroke="#e9b949" stroke-width="2" d="M210 18c-7 0-7-6-3-5 2 0 3 3 3 5 0-2 1-5 3-5 4-1 4 5-3 5z" />
+    <path stroke="#2c0c54" stroke-width="1.5" d="M450 9v4" />
+    <path fill="#c8322f" d="m442 33-2-12q4-6 10-9 6 3 10 9l-2 12z" /><path fill="none" stroke="#e9b949" stroke-width="2" d="M450 15v14M445.5 21h9" /><path fill="#e9b949" d="M441.5 29q8.5 2.5 17 0L458 34q-8 2-16 0z" />
+</svg>

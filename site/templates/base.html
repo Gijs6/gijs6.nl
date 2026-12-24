@@ -22,7 +22,9 @@
         {% else %}
             <link rel="stylesheet" href="/assets/styles/main.min.css" />
         {% endif %}
-        <link rel="stylesheet" href="/christmas/christmas.css" />
+        {% if data.skin %}
+            <link rel="stylesheet" href="/skins/{{ data.skin }}/skin.css" />
+        {% endif %}
 
         <link rel="canonical" href="https://gijs6.nl{%- if canonical_path -%}{{ canonical_path }}{%- else -%}/{%- endif -%}" />
 
